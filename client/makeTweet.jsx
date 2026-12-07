@@ -83,9 +83,9 @@ const TweetForm = (props) => {
                 <label htmlFor="message">Message:</label>
                 <input id="tweetNote" type="text" name="message" placeholder="Notes" />
                 <label htmlFor="color">Color:</label>
-                <input id="tweetColor" type="text" name="color" placeholder="Color" />
+                <input id="tweetColor" type="text" name="color" placeholder="Color" /> 
                 <br />
-                <input className="makeTweetSubmit" type="submit" value="Make Tweet" />
+                <input className="makeTweetSubmit" type="submit" placeholder="Make Tweet" />
             </form>
         )
     } else {
@@ -104,7 +104,7 @@ const TweetForm = (props) => {
                 <label htmlFor="message">Message:</label>
                 <input id="tweetNote" type="text" name="message" placeholder="Notes" />
                 <br />
-                <input className="makeTweetSubmit" type="submit" value="Make Tweet" />
+                <input className="makeTweetSubmit" type="submit" placeholder="Make Tweet" />
             </form>
         )
 
