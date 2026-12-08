@@ -4,99 +4,196 @@ html, body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
-}
+    background-image: linear-gradient(to top, #e1ce7a, #e7da8b, #ede79c, #f4f3ad, #fbffbf);
 
-#logo {
-    height: 40px;
-    width: 40;
-    padding-top: 5px;
-    float:left;
-    border-radius: 8px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
 }
 
 nav {
     width: 100%;
-    height: 50px;
-    background-color: #55acee;
+    height: 60;
+    background-image: linear-gradient(to right, #fdd692, #fabf7c, #f6a76b, #f28d5e, #ec7357);
+    filter: drop-shadow(0px 3px 1px #754f44)
+
 }
 
 nav:nth-child(1) {
-    padding-left: 25px;
+    padding-left: 0;
 }
 
-.navlink {
+
+.navlink{
     padding: 5px;
     padding-top: 12px;
-    padding-left: 20px;
-    color: white;
-    font-size: 1.3em;
-    float: left;
+    padding-right: 40px;
+    color: #ec7357;
+    font-size: 2em;
+    float: right;
 }
 
-.navlink a, .navlink a:link, .navlink a:visited, .navlink a:hover, .navlink a:active {
-    color: white;
+nav > h1{
+    margin-top: 6px;
+    margin-left: 6px;
+    float: left;
+}
+.navlink a, .navlink a:link, .navlink a:visited, .navlink a:hover, .navlink a:active, nav > h1 {
+    color: #754f44;
     text-decoration: none;
     padding: 5px;
     border-radius: 4px;
-    background-color: #55acee;
     transition: background-color 0.4s ease;
 }
 
 .navlink a:hover {
     transition: background-color 0.8s ease;
-    background-color: #66bdff;
+    background-color: #ec7357;
+    color:white;
 }
 
-.domoForm {
-    border: 2px solid #338acc;
-    height: 35px;
+/* Organization */
+
+#organization{
+    display: flex;
+    width: 100%;
+    height: 50%;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    padding-right: 10px;
+    padding-left: 10px;
+    padding: 4px;
+    
+}
+
+#intro{
+    padding-left: 1em;
+    width: 75%;
+    height: auto;
+
+    color: #754f44;
+}
+#intro > h1 {
+    font-size: 3em;
+}
+#intro > h2 {
+    font-size: 2em;
+        color: #ec7357;
+    font-style: italic;
+}
+
+#app{
+    width: 100vw;
+}
+
+#app>div{
+    display: flex;
+    height: 80%;
+    width: 90%;
+
+    flex-direction: row;
+
+    justify-content: flex-start;
+}
+
+#tweetIntro > h1{
+    color:#754f44;
+}
+
+#tweetIntro > h2 {
+    color:#ec7357;
+}
+
+#tweetIntro{
+    padding-left: 50px;
+}
+
+
+.tweetForm {
+
+
     width: fit-content;
+    height: 100%;
     margin-top:0px;
-    padding-top:10px;
-    padding-right: 5px;
-    background-color: #55acee;
+    padding-top:0px;
+    padding-right: 30px;
+    padding-left: 50px;
+
+    background-color: rgba(236, 115, 87, 0.3);
     border-bottom-right-radius: 4px;
     border-top-right-radius: 4px;
-}
+    display: flex;
+    flex-direction: column;
 
-.domoForm label {
-    display: inline-block;
-    width: auto;
-    margin-left: 10px;
-    font-size: 1.2em;
+    justify-content: space-around;
+
     float: left;
-    color: white;
 }
 
-.domoForm input[type=text] {
+.tweetForm >div {
+    display: flex;
+    flex-direction: column;
+}
+
+.tweetForm label {
+    display: inline-block;
+    text-align: left;
+    font-size: 1.2em;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+    font-weight: bold;
+
+    padding: 5px;
+    color: #754f44;
+}
+
+.tweetForm input[type=text] {
     float:left;
 }
 
-.makeDomoSubmit {
-    transition: background-color 0.4s ease;
-    display: inline;
-    width: 90px;
-    background-color: #55acee;
-    border-radius: 2px;
+.makeTweetSubmit {
+     width: auto;
+    background-color: #ec7357;
+    border-radius: 15px;
+    border-color: #E1CE7a;
+    padding: 3px 0px;
     color: white;
+
+    font-size: 1.5em;
+
     text-decoration: none;
 }
 
-.makeDomoSubmit:link, .makeDomoSubmit:visited, .makeDomoSubmit:hover, .makeDomoSubmit:active {
+.makeTweetSubmit:link, .makeTweetSubmit:visited, .makeTweetSubmit:hover, .makeTweetSubmit:active {
     color: white;
 }
 
-.makeDomoSubmit:hover {
+.makeTweetSubmit:hover {
     transition: background-color 0.4s ease;
-    background-color: #338acc;
+    background-color: #E1CE7a;
 }
 
 .mainForm {
-    height: 300px;
-    width: 350px;
+    width: max-content;
+    height: min-content;
     margin: 0 auto;
-    padding-top: 350px;
-    font-size: 1.2em;
+    font-size: 2em;
+    padding: 5px;
+    padding-bottom: 10px;
+    margin-top: 1em;
+    border-radius: 15px;
+    background-color: rgba(236, 115, 87, 0.3);
+
+
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: center;
+    align-items: center;
 }
 
 .mainForm h3 {
@@ -105,23 +202,29 @@ nav:nth-child(1) {
 
 .mainForm label {
     display: inline-block;
-    width: 100px;
-    margin-right: 10px;
     text-align: right;
     font-size: 1.2em;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+    padding: 5px;
 }
 
 .formSubmit {
     transition: background-color 0.4s ease;
     display: block;
     text-align: center;
-    margin: 0 auto;
-    margin-top: 14px;
-    font-size: 1.2em;
-    width: 100px;
-    background-color: #55acee;
-    border-radius: 2px;
-    border-color: #66acee;
+
+    margin-top: 20px;
+    font-size: 1em;
+
+    padding: 5px;
+
+    width: auto;
+    background-color: #ec7357;
+    border-radius: 15px;
+    border-color: #E1CE7a;
     padding: 3px 0px;
     color: white;
     text-decoration: none;
@@ -133,40 +236,36 @@ nav:nth-child(1) {
 
 .formSubmit:hover {
     transition: background-color 0.4s ease;
-    background-color: #338acc;
+    background-color: #E1CE7a;
+    color:#754f44;
 }
 
 #user, #pass, #pass2 {
     text-align: center;
+    color: #754f44;
     font-size: 1.1em;
     width: 180px;
     border-radius: 6px;
 }
 
+.mainForm label {
+     color: #754f44;
+     font-weight: bold;
+}
+
 #user:focus, #pass:focus, #pass2:focus {
     outline: none;
-    box-shadow: 0px 0px 1px 1px #55acee;
+    box-shadow: 0px 0px 1px 1px #E1CE7a;
 }
 
 .hidden {
     display: none;
 }
 
-#domoMessage {
-    top: 250px;
-    width: 250px;
-    height: 650px;
-    position: absolute;
-    z-index: 200;
-    right: 0px;
-    overflow: hidden;
-}
 
-#domoMessage h3 {
-    width: 200px;
-    position: absolute;
-    top: 0px;
-    left: 20px;
+
+#tweetMessage h3 {
+        padding: 5px;
 }
 
 #speech {
@@ -176,63 +275,51 @@ nav:nth-child(1) {
 }
 
 #errorMessage {
-    font-size: 1.2em;
+    font-size: 1.7em;
     font-weight: bold;
     color: red;
     font-style: italic;
 }
 
-#domo {
+#tweet {
     z-index: 225;
     margin-top: -20px;
     margin-left: 135px;
-    height: 450px;
     width: fit-content;
-    -ms-transform: rotate(330deg);
-    -webkit-transform: rotate(330deg); 
-    transform: rotate(330deg);
 }
 
-#domos {
+
+#tweets {
     width: 40%;
-    min-width: 400px;
-    border: 2px solid #55acee;
     border-radius: 4px;
-    margin: 0 auto;
-    margin-top: 100px;
+    padding: 5px;
+    margin-left: 30vw;
+    float: right;
+
+      background-color: rgba(236, 115, 87, 0.3);
 }
 
-.domo {
+.tweet {
     width: 95%;
     margin: 0 auto;
-    margin-top: 2px;
+    margin-top: 10px;
     margin-bottom: 2px;
-    border: 2px solid #55acee;
     border-radius: 4px;
-    background-color: #55acee;
+    background-color: #f28d5e;
     padding: 10px;
     min-height:60px;
     overflow: hidden;
 }
 
-.domo:hover {
+.tweet:hover {
     transition: border-color 0.2s ease-out;
     border-color: rgba(255,255,255, 0.8);
     transition: background-color 2.6s ease-out;
-    background-color: #66bfff;
+    background-color: #E1CE7a;
 }
 
-img.domoFace {
-    margin-left: 25px;
-    margin-right: 10px;
-    height: 50px;
-    width: 50px;
-    border-radius: 4px;
-    margin-top:10px;
-    float:left;
-}
 
-h3.emptyDomo {
+h3.emptyTweet {
     width: 400px;
     font-size: 1.5em;
     margin: 0 auto;
@@ -240,7 +327,7 @@ h3.emptyDomo {
     margin-top: 18px;
 }
 
-h3.domoName {
+h3.tweetName {
     float:left;
     width: 200px;
     font-weight: bold;
@@ -248,7 +335,7 @@ h3.domoName {
     font-size: 1.5em;
 }
 
-h3.domoAge {
+h3.tweetAge {
     float:right;
     text-align: left;
     width: 100px;
@@ -257,10 +344,10 @@ h3.domoAge {
     font-size: 1.5em;
 }
 
-.domo:first-child {
+.tweet:first-child {
     margin-top: 10px;
 }
 
-.domo:last-child {
+.tweet:last-child {
     margin-bottom:10px;
 }

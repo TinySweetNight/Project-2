@@ -76,14 +76,30 @@ const TweetForm = (props) => {
                 method="POST"
                 className="tweetForm"
             >
-                <label htmlFor="species">Species:</label>
-                <input id="tweetSpecies" type="text" name="species" placeholder="Species" />
-                <label htmlFor="location">Location:</label>
+                <div>
+                     <label htmlFor="species">Species:</label>
+                     <input id="tweetSpecies" type="text" name="species" placeholder="Species" />
+
+                </div>
+               
+               <div>
+                   <label htmlFor="location">Location:</label>
                 <input id="tweetLocation" type="text" name="location" placeholder="Spotted Location" />
-                <label htmlFor="message">Message:</label>
+
+               </div>
+             
+             <div>
+                 <label htmlFor="message">Message:</label>
                 <input id="tweetNote" type="text" name="message" placeholder="Notes" />
-                <label htmlFor="color">Color:</label>
+
+             </div>
+               
+               <div>
+                  <label htmlFor="color">Color:</label>
                 <input id="tweetColor" type="text" name="color" placeholder="Color" /> 
+
+               </div>
+              
                 <br />
                 <input className="makeTweetSubmit" type="submit" placeholder="Make Tweet" />
             </form>
@@ -97,12 +113,21 @@ const TweetForm = (props) => {
                 method="POST"
                 className="tweetForm"
             >
-                <label htmlFor="species">Species:</label>
-                <input id="tweetSpecies" type="text" name="species" placeholder="Species" />
+                <div>
+                    <label htmlFor="species">Species:</label>
+                     <input id="tweetSpecies" type="text" name="species" placeholder="Species" />
+                </div>
+                
+                <div>
                 <label htmlFor="location">Location:</label>
                 <input id="tweetLocation" type="text" name="location" placeholder="Spotted Location" />
+                </div>
+            
+            <div>
                 <label htmlFor="message">Message:</label>
                 <input id="tweetNote" type="text" name="message" placeholder="Notes" />
+            </div>
+            
                 <br />
                 <input className="makeTweetSubmit" type="submit" placeholder="Make Tweet" />
             </form>
