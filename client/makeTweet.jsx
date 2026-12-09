@@ -184,7 +184,7 @@ const TweetList = (props) => {
                     <h2 className="tweetSpecies">{tweet.species}</h2>
                     <h3 className="tweetLocation">Location: {tweet.location}</h3>
                     <p className="tweetNote">{tweet.message}</p>
-                    <button onClick={() => deleteTweet(tweet._id, props.triggerReload)}>Delete</button>
+                    <button onClick={() => deleteTweet(tweet._id, props.triggerReload) } className="deleteTweet">Delete</button>
                 </div>
             );
         }
